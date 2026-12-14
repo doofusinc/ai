@@ -31,3 +31,6 @@ html,body{height:100%;width:100%;overflow:hidden;overscroll-behavior:none}body{p
 .chats .chat-row .open-chat{font-size:13px}
 .main header{border-bottom:1px solid transparent}
 @media(max-width:680px){.thread{gap:19px}.messages{padding:17px 12px}}
+
+/* Stable polished chat: lightweight transitions, no costly repeated animations */
+.messages{contain:layout style;overscroll-behavior-y:contain}.msg-body{overflow-wrap:anywhere}.thread{padding-bottom:12px}.typing .dots{width:38px!important;height:12px!important}.typing .dots::before,.typing .dots::after{width:38px!important;height:7px!important}.input-shell{box-shadow:none;border-color:var(--border)}.input-shell:focus-within{border-color:#807c9e;box-shadow:0 0 0 2px #807c9e18}.sidebar .chat-row{border-radius:11px}.sidebar .chat-row.active{background:var(--hover)}.chat-row .open-chat{font-weight:450}.msg.user .msg-body{background:#2b2c32}.welcome h1{letter-spacing:-1.4px}.suggestions button{border-radius:14px}.message-actions{transition:opacity .12s ease}@media(prefers-reduced-motion:reduce){.message-actions,.suggestions button{transition:none}}
