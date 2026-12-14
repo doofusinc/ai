@@ -31,7 +31,7 @@ export default {
           'Authorization': 'Bearer ' + env.OPENROUTER_API_KEY,
           'Content-Type': 'application/json', 'X-Title':'Marlon AI'
         },
-        body: JSON.stringify({model:body.model,messages:body.messages,max_completion_tokens:1024})
+        body: JSON.stringify({model:body.model,messages:body.messages,max_completion_tokens: Math.min(8192, Math.max(256, Number(body.max_tokens)||2048))})
       });
       return new Response(await upstream.text(), {status:upstream.status,headers:{'Content-Type':'application/json',...cors}});
     } catch { return json({error:{message:'OpenRouter connection failed'}},502); }
