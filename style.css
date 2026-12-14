@@ -15,3 +15,19 @@ html,body{height:100%;width:100%;overflow:hidden;overscroll-behavior:none}body{p
 
 /* White, smooth four-dot rotating loader inspired by paired radial gradients */
 .typing .dots{width:76px;height:20px;aspect-ratio:unset;display:grid;position:relative;place-items:center;padding:0!important;margin:5px 0;background:none!important;border:0!important;box-shadow:none!important;overflow:visible}.typing .dots::before,.typing .dots::after{content:"";grid-area:1/1;width:76px;height:15px;background-repeat:no-repeat;background-size:20% 100%;will-change:transform;transform-origin:50% 50%;filter:none}.typing .dots::before{background-image:radial-gradient(farthest-side,#fff 94%,transparent),radial-gradient(farthest-side,#fff 94%,transparent);background-position:left center,right center;animation:marlonLoaderForward 1.55s cubic-bezier(.55,.03,.4,.98) infinite}.typing .dots::after{background-image:radial-gradient(farthest-side,#fff 94%,transparent),radial-gradient(farthest-side,#fff 94%,transparent);background-position:33.333% center,66.667% center;animation:marlonLoaderBackward 1.55s cubic-bezier(.55,.03,.4,.98) infinite}.typing .dots i{display:none!important}@keyframes marlonLoaderForward{0%,10%{transform:rotate(0)}75%,100%{transform:rotate(180deg)}}@keyframes marlonLoaderBackward{0%,10%{transform:rotate(0)}75%,100%{transform:rotate(-180deg)}}.msg.assistant .message-actions{display:flex;gap:4px}.msg.assistant .message-actions button{border-radius:8px;transition:background .16s,transform .16s}.msg.assistant .message-actions button:hover{transform:translateY(-1px)}.thread>.retry{display:none!important}@media(prefers-reduced-motion:reduce){.typing .dots::before,.typing .dots::after{animation:none!important}}
+/* Compact thinking indicator and subtle interface refinement */
+.typing .dots{width:38px!important;height:12px!important;margin:3px 0!important;gap:0!important}
+.typing .dots::before,.typing .dots::after{width:38px!important;height:7px!important;background-size:18% 100%!important}
+.typing .dots::before{animation-duration:1.7s!important}
+.typing .dots::after{animation-duration:1.7s!important}
+.thread{gap:22px}
+.msg{gap:11px}
+.msg.user .msg-body{border-radius:17px;padding:11px 16px}
+.message-actions button{width:28px;height:27px;border-radius:9px;transition:background .16s ease,color .16s ease,transform .16s ease}
+.message-actions button:hover{transform:translateY(-1px)}
+.input-shell{border-radius:20px;transition:border-color .18s ease,box-shadow .18s ease}
+.input-shell:focus-within{box-shadow:0 0 0 2px #b8b0ff12}
+.chats .chat-row{transition:background-color .15s ease}
+.chats .chat-row .open-chat{font-size:13px}
+.main header{border-bottom:1px solid transparent}
+@media(max-width:680px){.thread{gap:19px}.messages{padding:17px 12px}}
